@@ -1,0 +1,90 @@
+[
+  {
+    "tag": "card_arrival",
+    "patterns": [
+      "I am still waiting on my card?",
+      "What can I do if my card still hasn't arrived after 2 weeks?",
+      "I have been waiting over a week. Is the card still coming?",
+      "Can I track my card while it is in the process of delivery?",
+      "How do I know if I will get my card, or if it is lost?"
+    ],
+    "response": "Cards usually arrive in 7 to 10 working days. Check the app to track yours."
+  },
+  {
+    "tag": "lost_or_stolen_card",
+    "patterns": [
+      "Has there been any activity on my card today?",
+      "I lost my wallet and all my cards were in it.",
+      "I'm panicking!  I lost my card!  Help!",
+      "I need to report a stolen card",
+      "How do I replace a stolen card?"
+    ],
+    "response": "Sorry to hear that. Please freeze your card in the app right away and order a replacement."
+  },
+  {
+    "tag": "exchange_rate",
+    "patterns": [
+      "What is my money worth in other countries?",
+      "Will my money be of equal value when I travel abroad?",
+      "Do you know the rate of exchange?",
+      "What foreign exchange rate will I get on weekdays and on the weekends?",
+      "What is the exchange looking like?"
+    ],
+    "response": "We use the live market exchange rate with no hidden markup. You can see it in the app before you pay."
+  },
+  {
+    "tag": "pin_blocked",
+    "patterns": [
+      "I have exceeded the number of PIN attempts",
+      "I mistook my pin and now I am locked.  Can you unlock me?",
+      "Please help me unblock my pin which I put the wrong one too many times.",
+      "Help me unblock my account.  I entered the PIN wrong too many times.",
+      "I locked myself out of my account, how do I unblock my PIN?"
+    ],
+    "response": "Your PIN is blocked after too many wrong tries. You can unblock it in the app under Card settings."
+  },
+  {
+    "tag": "top_up_failed",
+    "patterns": [
+      "I think my top-up has failed.",
+      "Top-up is not working",
+      "My top up is not working",
+      "My top-up hasn't gone through, what happened?",
+      "My top-up was rejected by an app."
+    ],
+    "response": "A failed top-up is usually a card or bank limit. Please try another card or contact your bank."
+  },
+  {
+    "tag": "get_physical_card",
+    "patterns": [
+      "I'm not sure what to do about the PIN, because I don't have one yet.",
+      "Is my PIN sent separably?",
+      "Where can I get my card PIN?",
+      "my pin hasn't arrived in the post! How do I cancel it or get a new one?",
+      "Where is the card PIN located?"
+    ],
+    "response": "You can order a physical card in the app under Cards, then Order card."
+  },
+  {
+    "tag": "card_payment_fee_charged",
+    "patterns": [
+      "There was a fee charged when I paid with my card.",
+      "I received a fee I should not have.",
+      "Why am I being a charged for using my card?",
+      "Tell me why there is a fee for a card payment.",
+      "I don't understand why I'm being charged for using my card."
+    ],
+    "response": "A fee can apply to some card payments. Check the fee details in your transaction."
+  },
+  {
+    "tag": "cash_withdrawal_charge",
+    "patterns": [
+      "Why is there a charge when I took out money?",
+      "Why have I been charged a fee for cash withdrawal?",
+      "I made a cash withdrawl and there is a charge.  What is this?",
+      "I am inquiring about why there was an extra fee charged when I used an ATM.",
+      "Why am I being charged extra when I withdrew money?"
+    ],
+    "response": "Cash withdrawals are free up to your monthly limit, then a small fee applies."
+  }
+]
